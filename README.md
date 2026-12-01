@@ -13,5 +13,6 @@
 | [Практическая 1](practice_1_git) | Git и организация проекта |
 | [Практическая 2](practice_2_gitlab) | GitLab и Runner |
 | [Практическая 3](practice_3_api) | User Service на FastAPI |
+| [Практическая 4](practice_4_brokers) | Kafka, HAProxy и RabbitMQ |
 
 В папке каждой работы находятся исходные файлы, результаты проверок и отчёт Word.

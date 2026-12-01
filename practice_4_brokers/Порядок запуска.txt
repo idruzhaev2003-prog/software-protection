@@ -1,0 +1,31 @@
+Практическая 4 — Kafka, HAProxy, RabbitMQ
+Дружаев И.М., группа 25-КМ-ИБ1
+
+Требуются Docker Engine/Desktop и Docker Compose. Из папки проекта:
+
+python3 -c 'import secrets; print("RABBITMQ_PASSWORD=" + secrets.token_hex(24))' > .env
+docker compose up -d --build
+docker compose ps -a
+
+Пароль пользователя RabbitMQ lab задаётся в .env. Файл исключён из Git.
+
+Kafka UI: http://127.0.0.1:8088
+Producer Swagger: http://127.0.0.1:8020/docs
+Consumer Swagger: http://127.0.0.1:8021/docs
+RabbitMQ Management: http://127.0.0.1:15672
+
+Проверка в Postman:
+1. Импортировать Brokers_API.postman_collection.json.
+2. Выполнить всю коллекцию по порядку: Run → Local → 1 iteration → Start run.
+3. Ожидаемый результат: 16 запросов, 32 Passed, 0 Failed, 0 Errors.
+
+Повторение функциональных проверок и измерений:
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-checks.txt
+python check_brokers.py
+
+Остановка контейнеров с сохранением данных брокеров:
+docker compose down
+
+Описание конфигурации и результаты измерений приведены в README.md.
