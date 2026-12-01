@@ -1,0 +1,35 @@
+{
+  "tests": 14,
+  "failures": 0,
+  "errors": 0,
+  "coverage": {
+    "covered_lines": 30,
+    "num_statements": 30,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100",
+    "num_branches": 6,
+    "num_partial_branches": 0,
+    "covered_branches": 6,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0,
+    "percent_branches_covered_display": "100"
+  },
+  "report_pages": 12,
+  "screenshots": 5,
+  "tables_centered": true,
+  "template_preserved": true,
+  "changed_package_parts": [
+    "[Content_Types].xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels"
+  ],
+  "report_sha256": "63c957ab3eef7e9806465e0f1809ffa6f9d74c3d4886252b8d89e101e405477b",
+  "report_authors": [
+    "Дружаев И.М."
+  ],
+  "report_edited": "2026-12-01"
+}

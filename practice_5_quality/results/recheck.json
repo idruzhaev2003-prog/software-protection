@@ -1,0 +1,24 @@
+{
+  "rechecked_for": "Дружаев И.М.",
+  "group": "25-КМ-ИБ1",
+  "passed": 14,
+  "failures": 0,
+  "cwd": "practice_5_quality",
+  "scope": "existing automated tests after folder and helper-file renaming",
+  "coverage": {
+    "covered_lines": 30,
+    "num_statements": 30,
+    "percent_covered": 100.0,
+    "percent_covered_display": "100",
+    "missing_lines": 0,
+    "excluded_lines": 0,
+    "percent_statements_covered": 100.0,
+    "percent_statements_covered_display": "100",
+    "num_branches": 6,
+    "num_partial_branches": 0,
+    "covered_branches": 6,
+    "missing_branches": 0,
+    "percent_branches_covered": 100.0,
+    "percent_branches_covered_display": "100"
+  }
+}
