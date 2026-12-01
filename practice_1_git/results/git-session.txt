@@ -1,0 +1,147 @@
+$ git clone https://github.com/idruzhaev2003-prog/software-protection.git /Users/ezf/Documents/Учеба/Дружаев/software-protection
+Cloning into '/Users/ezf/Documents/Учеба/Дружаев/software-protection'...
+
+$ git config user.name Дружаев И.М.
+
+$ git config user.email 363565056+idruzhaev2003-prog@users.noreply.github.com
+
+$ git config commit.gpgsign false
+
+$ git config core.quotePath false
+
+$ git add .
+
+$ git commit -m feat: initial project structure added
+[main a5378a5] feat: initial project structure added
+ 5 files changed, 28 insertions(+), 2 deletions(-)
+ create mode 100644 .gitignore
+ create mode 100644 practices/practice-01/README.md
+ create mode 100644 practices/practice-01/docs/info.txt
+ create mode 100644 practices/practice-01/main.py
+
+$ python3 practices/practice-01/main.py
+Hello, World!
+
+$ git checkout -b feature/add_greeting
+Switched to a new branch 'feature/add_greeting'
+
+$ git add practices/practice-01/main.py
+
+$ git commit -m feat: add personalized greeting function
+[feature/add_greeting 646621d] feat: add personalized greeting function
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+$ python3 practices/practice-01/main.py
+Hello, Student!
+
+$ git checkout main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+
+$ git merge feature/add_greeting
+Updating a5378a5..646621d
+Fast-forward
+ practices/practice-01/main.py | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+$ git branch -d feature/add_greeting
+Deleted branch feature/add_greeting (was 646621d).
+
+$ git pull --ff-only origin main
+Already up to date.
+From https://github.com/idruzhaev2003-prog/software-protection
+ * branch            main       -> FETCH_HEAD
+
+$ git push origin main
+To https://github.com/idruzhaev2003-prog/software-protection.git
+   f044919..646621d  main -> main
+
+$ git checkout -b hotfix/readme_update
+Switched to a new branch 'hotfix/readme_update'
+
+$ git commit -am docs: update title
+[hotfix/readme_update 44c126d] docs: update title
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git checkout main
+Your branch is up to date with 'origin/main'.
+Switched to branch 'main'
+
+$ git commit -am docs: fix version
+[main 4b6f68e] docs: fix version
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git merge hotfix/readme_update
+Auto-merging practices/practice-01/README.md
+CONFLICT (content): Merge conflict in practices/practice-01/README.md
+Automatic merge failed; fix conflicts and then commit the result.
+
+$ git status --short
+UU practices/practice-01/README.md
+
+$ git add practices/practice-01/README.md
+
+$ git commit -m merge: resolve conflict in README
+[main e2ba6cb] merge: resolve conflict in README
+
+$ git branch -d hotfix/readme_update
+Deleted branch hotfix/readme_update (was 44c126d).
+
+$ git checkout -b feature/config
+Switched to a new branch 'feature/config'
+
+$ git add practices/practice-01/config.ini
+
+$ git commit -m chore: add config file
+[feature/config 6d51679] chore: add config file
+ 1 file changed, 3 insertions(+)
+ create mode 100644 practices/practice-01/config.ini
+
+$ git checkout main
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+Switched to branch 'main'
+
+$ git merge --no-ff feature/config -m merge: integrate application settings
+Merge made by the 'ort' strategy.
+ practices/practice-01/config.ini | 3 +++
+ 1 file changed, 3 insertions(+)
+ create mode 100644 practices/practice-01/config.ini
+
+$ git branch -d feature/config
+Deleted branch feature/config (was 6d51679).
+
+$ git log --reverse --format=%h %s
+f044919 Initial commit
+a5378a5 feat: initial project structure added
+646621d feat: add personalized greeting function
+44c126d docs: update title
+4b6f68e docs: fix version
+6d51679 chore: add config file
+e2ba6cb merge: resolve conflict in README
+1007ab2 merge: integrate application settings
+
+$ git log --oneline --graph --all
+*   1007ab2 merge: integrate application settings
+|\  
+| * 6d51679 chore: add config file
+|/  
+*   e2ba6cb merge: resolve conflict in README
+|\  
+| * 44c126d docs: update title
+* | 4b6f68e docs: fix version
+|/  
+* 646621d feat: add personalized greeting function
+* a5378a5 feat: initial project structure added
+* f044919 Initial commit
+
+$ git push origin main
+To https://github.com/idruzhaev2003-prog/software-protection.git
+   646621d..1007ab2  main -> main
+
+$ git rev-parse HEAD
+1007ab213080deee56ea38633ba5f34a01a933a8
+
+$ git status --short --branch
+## main...origin/main

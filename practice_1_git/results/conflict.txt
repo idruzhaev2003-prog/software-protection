@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# Super Project v1.9
+=======
 # Super Project v2.0
+>>>>>>> hotfix/readme_update
 
 Практическая работа 1 — Дружаев И.М., 25-КМ-ИБ1.

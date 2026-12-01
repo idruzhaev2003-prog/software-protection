@@ -1,0 +1,435 @@
+[
+  {
+    "stage": "Клонирование",
+    "command": [
+      "git",
+      "clone",
+      "https://github.com/idruzhaev2003-prog/software-protection.git",
+      "/Users/ezf/Documents/Учеба/Дружаев/software-protection"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Cloning into '/Users/ezf/Documents/Учеба/Дружаев/software-protection'...\n"
+  },
+  {
+    "stage": "Настройка",
+    "command": [
+      "git",
+      "config",
+      "user.name",
+      "Дружаев И.М."
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Настройка",
+    "command": [
+      "git",
+      "config",
+      "user.email",
+      "363565056+idruzhaev2003-prog@users.noreply.github.com"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Настройка",
+    "command": [
+      "git",
+      "config",
+      "commit.gpgsign",
+      "false"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Настройка",
+    "command": [
+      "git",
+      "config",
+      "core.quotePath",
+      "false"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Структура",
+    "command": [
+      "git",
+      "add",
+      "."
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Структура",
+    "command": [
+      "git",
+      "commit",
+      "-m",
+      "feat: initial project structure added"
+    ],
+    "returncode": 0,
+    "stdout": "[main a5378a5] feat: initial project structure added\n 5 files changed, 28 insertions(+), 2 deletions(-)\n create mode 100644 .gitignore\n create mode 100644 practices/practice-01/README.md\n create mode 100644 practices/practice-01/docs/info.txt\n create mode 100644 practices/practice-01/main.py\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Первый запуск",
+    "command": [
+      "python3",
+      "practices/practice-01/main.py"
+    ],
+    "returncode": 0,
+    "stdout": "Hello, World!\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Новая функция",
+    "command": [
+      "git",
+      "checkout",
+      "-b",
+      "feature/add_greeting"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Switched to a new branch 'feature/add_greeting'\n"
+  },
+  {
+    "stage": "Новая функция",
+    "command": [
+      "git",
+      "add",
+      "practices/practice-01/main.py"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Новая функция",
+    "command": [
+      "git",
+      "commit",
+      "-m",
+      "feat: add personalized greeting function"
+    ],
+    "returncode": 0,
+    "stdout": "[feature/add_greeting 646621d] feat: add personalized greeting function\n 1 file changed, 3 insertions(+), 3 deletions(-)\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Проверка имени",
+    "command": [
+      "python3",
+      "practices/practice-01/main.py"
+    ],
+    "returncode": 0,
+    "stdout": "Hello, Student!\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Слияние",
+    "command": [
+      "git",
+      "checkout",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "Your branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n",
+    "stderr": "Switched to branch 'main'\n"
+  },
+  {
+    "stage": "Слияние",
+    "command": [
+      "git",
+      "merge",
+      "feature/add_greeting"
+    ],
+    "returncode": 0,
+    "stdout": "Updating a5378a5..646621d\nFast-forward\n practices/practice-01/main.py | 6 +++---\n 1 file changed, 3 insertions(+), 3 deletions(-)\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Слияние",
+    "command": [
+      "git",
+      "branch",
+      "-d",
+      "feature/add_greeting"
+    ],
+    "returncode": 0,
+    "stdout": "Deleted branch feature/add_greeting (was 646621d).\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Синхронизация",
+    "command": [
+      "git",
+      "pull",
+      "--ff-only",
+      "origin",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "Already up to date.\n",
+    "stderr": "From https://github.com/idruzhaev2003-prog/software-protection\n * branch            main       -> FETCH_HEAD\n"
+  },
+  {
+    "stage": "Синхронизация",
+    "command": [
+      "git",
+      "push",
+      "origin",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/idruzhaev2003-prog/software-protection.git\n   f044919..646621d  main -> main\n"
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "checkout",
+      "-b",
+      "hotfix/readme_update"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Switched to a new branch 'hotfix/readme_update'\n"
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "commit",
+      "-am",
+      "docs: update title"
+    ],
+    "returncode": 0,
+    "stdout": "[hotfix/readme_update 44c126d] docs: update title\n 1 file changed, 1 insertion(+), 1 deletion(-)\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "checkout",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "Your branch is up to date with 'origin/main'.\n",
+    "stderr": "Switched to branch 'main'\n"
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "commit",
+      "-am",
+      "docs: fix version"
+    ],
+    "returncode": 0,
+    "stdout": "[main 4b6f68e] docs: fix version\n 1 file changed, 1 insertion(+), 1 deletion(-)\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "merge",
+      "hotfix/readme_update"
+    ],
+    "returncode": 1,
+    "stdout": "Auto-merging practices/practice-01/README.md\nCONFLICT (content): Merge conflict in practices/practice-01/README.md\nAutomatic merge failed; fix conflicts and then commit the result.\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфликт",
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "returncode": 0,
+    "stdout": "UU practices/practice-01/README.md\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Разрешение конфликта",
+    "command": [
+      "git",
+      "add",
+      "practices/practice-01/README.md"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Разрешение конфликта",
+    "command": [
+      "git",
+      "commit",
+      "-m",
+      "merge: resolve conflict in README"
+    ],
+    "returncode": 0,
+    "stdout": "[main e2ba6cb] merge: resolve conflict in README\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Разрешение конфликта",
+    "command": [
+      "git",
+      "branch",
+      "-d",
+      "hotfix/readme_update"
+    ],
+    "returncode": 0,
+    "stdout": "Deleted branch hotfix/readme_update (was 44c126d).\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "checkout",
+      "-b",
+      "feature/config"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Switched to a new branch 'feature/config'\n"
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "add",
+      "practices/practice-01/config.ini"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "commit",
+      "-m",
+      "chore: add config file"
+    ],
+    "returncode": 0,
+    "stdout": "[feature/config 6d51679] chore: add config file\n 1 file changed, 3 insertions(+)\n create mode 100644 practices/practice-01/config.ini\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "checkout",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "Your branch is ahead of 'origin/main' by 3 commits.\n  (use \"git push\" to publish your local commits)\n",
+    "stderr": "Switched to branch 'main'\n"
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "merge",
+      "--no-ff",
+      "feature/config",
+      "-m",
+      "merge: integrate application settings"
+    ],
+    "returncode": 0,
+    "stdout": "Merge made by the 'ort' strategy.\n practices/practice-01/config.ini | 3 +++\n 1 file changed, 3 insertions(+)\n create mode 100644 practices/practice-01/config.ini\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Конфигурация",
+    "command": [
+      "git",
+      "branch",
+      "-d",
+      "feature/config"
+    ],
+    "returncode": 0,
+    "stdout": "Deleted branch feature/config (was 6d51679).\n",
+    "stderr": ""
+  },
+  {
+    "stage": "История",
+    "command": [
+      "git",
+      "log",
+      "--reverse",
+      "--format=%h %s"
+    ],
+    "returncode": 0,
+    "stdout": "f044919 Initial commit\na5378a5 feat: initial project structure added\n646621d feat: add personalized greeting function\n44c126d docs: update title\n4b6f68e docs: fix version\n6d51679 chore: add config file\ne2ba6cb merge: resolve conflict in README\n1007ab2 merge: integrate application settings\n",
+    "stderr": ""
+  },
+  {
+    "stage": "История",
+    "command": [
+      "git",
+      "log",
+      "--oneline",
+      "--graph",
+      "--all"
+    ],
+    "returncode": 0,
+    "stdout": "*   1007ab2 merge: integrate application settings\n|\\  \n| * 6d51679 chore: add config file\n|/  \n*   e2ba6cb merge: resolve conflict in README\n|\\  \n| * 44c126d docs: update title\n* | 4b6f68e docs: fix version\n|/  \n* 646621d feat: add personalized greeting function\n* a5378a5 feat: initial project structure added\n* f044919 Initial commit\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Финальная отправка",
+    "command": [
+      "git",
+      "push",
+      "origin",
+      "main"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "To https://github.com/idruzhaev2003-prog/software-protection.git\n   646621d..1007ab2  main -> main\n"
+  },
+  {
+    "stage": "Проверка",
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "returncode": 0,
+    "stdout": "1007ab213080deee56ea38633ba5f34a01a933a8\n",
+    "stderr": ""
+  },
+  {
+    "stage": "Проверка",
+    "command": [
+      "git",
+      "status",
+      "--short",
+      "--branch"
+    ],
+    "returncode": 0,
+    "stdout": "## main...origin/main\n",
+    "stderr": ""
+  }
+]
