@@ -15,5 +15,6 @@
 | [Практическая 3](practice_3_api) | User Service на FastAPI |
 | [Практическая 4](practice_4_brokers) | Kafka, HAProxy и RabbitMQ |
 | [Практическая 5](practice_5_quality) | Тестирование и контроль качества |
+| [Лабораторная 1](lab_1_cloud) | Архитектура платформы EduCloud |
 
 В папке каждой работы находятся исходные файлы, результаты проверок и отчёт Word.
