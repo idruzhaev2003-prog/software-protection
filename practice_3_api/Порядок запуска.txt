@@ -1,0 +1,29 @@
+Практическая 3 — FastAPI, Postman, интеграции
+Дружаев И.М., 25-КМ-ИБ1
+
+Требуется Python 3.10 или новее. Из папки проекта:
+
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python start_api.py
+
+Документация API: http://127.0.0.1:8010/docs
+Уведомления: http://127.0.0.1:8011/notifications/
+Остановка сервисов: Ctrl+C.
+
+Проверка в Postman:
+1. Импортировать Users_API.postman_collection.json.
+2. Выполнить всю коллекцию по порядку: Run → Local → 1 iteration → Start run.
+3. Ожидаемый результат: 15 запросов, 27 Passed, 0 Failed, 0 Errors.
+Последующие запросы используют JWT и user_id из предыдущих ответов.
+
+Автоматические проверки:
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+
+Данные хранятся в памяти. После перезапуска требуется повторная регистрация
+и вход. Notification Service сохраняет уведомления и пишет их в журнал,
+не отправляя электронную почту.
+
+Описание реализации и результаты проверок приведены в README.md.
